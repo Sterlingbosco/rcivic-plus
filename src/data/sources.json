@@ -52,7 +52,7 @@
   {
     "id": "national-day",
     "organization": "Ministère de l’Intérieur",
-    "title": "La fête nationale",
+    "title": "Fête nationale",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/principes-et-valeurs-de-la-republique/les-symboles-de-la-republique/la-fete-nationale/",
     "checkedAt": "2026-10-11",
     "updatedAt": null,
@@ -82,7 +82,7 @@
   {
     "id": "powers",
     "organization": "Ministère de l’Intérieur",
-    "title": "Présentation des trois pouvoirs (1/2)",
+    "title": "État de droit et séparation des pouvoirs : présentation des 3 pouvoirs (1/2)",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/systeme-institutionnel-et-politique/etat-de-droit-et-separation-des-pouvoirs/etat-de-droit-et-separation-des-pouvoirs-presentation-des-3-pouvoirs-1/",
     "checkedAt": "2026-10-11",
     "updatedAt": null,
@@ -312,7 +312,7 @@
   {
     "id": "state-of-law",
     "organization": "Ministère de l’Intérieur",
-    "title": "État de droit et séparation des pouvoirs : présentation de l’État de droit",
+    "title": "État de droit et séparation des pouvoirs : présentation de l’État de droit et principe de la séparation des pouvoirs",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/systeme-institutionnel-et-politique/etat-de-droit-et-separation-des-pouvoirs/etat-de-droit-et-separation-des-pouvoirs--presentation-de-letat-de-droit-et-principe-de-la-separation-des-pouvoirs/",
     "checkedAt": "2026-10-13",
     "updatedAt": null,
@@ -2151,11 +2151,111 @@
   },
   {
     "id": "csp-soins-urgents",
-    "organization": "Direction de l’information légale et administrative",
+    "organization": "Service Public — DILA",
     "title": "Qu'est-ce que l'aide médicale de l'État (AME) ?",
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3079",
     "checkedAt": "2026-11-28",
     "updatedAt": "2026-04-01",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "fx-sit-listes",
+    "organization": "Service-Public.fr",
+    "title": "Listes électorales : en cas de première inscription",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-03-03",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "fx-sit-ief",
+    "organization": "Service-Public.fr",
+    "title": "Instruction dans la famille",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F23429",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-01-30",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "fx-sit-1mai",
+    "organization": "Service-Public.fr",
+    "title": "Jours fériés et ponts dans le secteur privé",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2405",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-01-01",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "fx-sit-jure",
+    "organization": "Service-Public.fr",
+    "title": "Peut-on refuser d’être juré devant la cour d’assises ?",
+    "url": "https://www.service-public.gouv.fr/associations/vosdroits/F1044",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-03-06",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "fx-sit-charte",
+    "organization": "Préfecture du Nord",
+    "title": "Charte des droits et devoirs du citoyen français",
+    "url": "https://www.nord.gouv.fr/index.php/contenu/telechargement/33124/236132/file/Charte%20des%20droits%20et%20devoirs.pdf",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "fx-sit-harcelement",
+    "organization": "Service-Public.fr",
+    "title": "Harcèlement scolaire au collège et au lycée",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16509",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2025-11-04",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "fx-sit-fortuit",
+    "organization": "Ministère de la Culture (DRAC Grand Est)",
+    "title": "Les découvertes archéologiques fortuites",
+    "url": "https://www.culture.gouv.fr/regions/drac-grand-est/services/patrimoine/archeo/les-decouvertes-archeologiques-fortuites",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "fx-sit-mh",
+    "organization": "Ministère de la Culture",
+    "title": "Intervenir sur un immeuble classé",
+    "url": "https://www.culture.gouv.fr/Thematiques/monuments-sites/Interventions-demarches/travaux-sur-un-objet-un-immeuble-un-espace/intervenir-sur-un-immeuble-classe",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "fx-sit-cm",
+    "organization": "Collectivités locales (portail de l’État)",
+    "title": "Le conseil municipal",
+    "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/structures-territoriales/les-communes/le-conseil-municipal",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "fx-sit2-procuration",
+    "organization": "Service-Public.fr",
+    "title": "Vote par procuration",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-02-02",
     "license": "Référence factuelle ; aucun visuel repris",
     "type": "institutional"
   }
