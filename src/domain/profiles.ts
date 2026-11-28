@@ -33,6 +33,11 @@ export const PROFILES: readonly ProfileInfo[] = [
   },
 ];
 
+/** Étiquette d'un énoncé de la liste officielle, avec la mention de son profil. */
+export function officialLabel(id: Profile) {
+  return `ÉNONCÉ OFFICIEL ${profileInfo(id).shortName.toUpperCase()}`;
+}
+
 export function profileInfo(id: Profile): ProfileInfo {
   return PROFILES.find((profile) => profile.id === id)!;
 }

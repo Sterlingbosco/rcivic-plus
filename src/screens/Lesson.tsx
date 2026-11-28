@@ -3,6 +3,7 @@ import { useApp, useProfile } from '../app-context';
 import { themes } from '../data/content';
 import { PendingProfile } from '../components/PendingProfile';
 import { correctText } from '../domain/answers';
+import { officialLabel } from '../domain/profiles';
 import { completeLesson } from '../domain/progress';
 import type { ThemeId } from '../domain/schema';
 import { Icon } from '../components/Icon';
@@ -75,7 +76,11 @@ export function Lesson({ themeId }: { themeId: ThemeId }) {
       />
       <article className="lesson-card">
         <div className="lesson-card-top">
-          <span className="tag">ÉNONCÉ OFFICIEL CSP</span>
+          <span className="tag">
+            {question.type === 'QUESTION_OFFICIELLE'
+              ? officialLabel(question.level)
+              : 'QUESTION D’ENTRAÎNEMENT REFORMULÉE'}
+          </span>
           <AudioButton
             text={`${question.question} ${correctText(question)} ${question.explanation}`}
           />

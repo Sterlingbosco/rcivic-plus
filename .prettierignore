@@ -8,3 +8,4 @@ RosiApp.code-workspace
 data/reference-audit.json
 *.docx
 android
+.claude

@@ -1,4 +1,4 @@
-﻿import { readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import { questions, sources, themes } from '../src/data/content';
 import { questionSchema, validateCorpus, progressSchema } from '../src/domain/schema';
@@ -11,13 +11,12 @@ const THEMES = [
   'histoire_culture',
   'vie_societe',
 ] as const;
-// Ã‰noncÃ©s officiels publiÃ©s par profil et par thÃ¨me (PV / SI / DD / HC / VS) ; le reste est diffÃ©rÃ©.
+// Énoncés officiels publiés par profil et par thème (PV / SI / DD / HC / VS) ; le reste est différé.
 const PUBLISHED = {
   CSP: [37, 46, 29, 43, 29],
   CR: [33, 48, 25, 38, 26],
   NAT: [27, 47, 21, 66, 40],
 } as const;
-// L'histoire existe sous deux préfixes (CSP-HG-… d'origine, CSP-HC-… ensuite) : seuls les ids doivent être uniques.
 // L'histoire existe sous deux préfixes pour la CSP (CSP-HG-… d'origine, CSP-HC-… ensuite) : les ids
 // restent opaques et seuls leur unicité et leur profil comptent (les badges lisent thème et profil).
 const PREFIX = {
@@ -50,17 +49,18 @@ it('valide tout le corpus, les IDs et les liens vers les sources', () => {
         q.id,
       ).toBe(true);
       expect(q.sourceId, q.id).toBe({ CSP: 'csp-list', CR: 'cr-list', NAT: 'nat-list' }[profile]);
-      if (profile === 'CSP') expect(q.correctAnswers, q.id).toBeUndefined();
+      // Format de l'examen : quatre propositions, une seule vraie, dans tous les profils.
+      expect(q.correctAnswers, q.id).toBeUndefined();
     }
   }
-  expect(questions.filter((q) => q.type === 'QUESTION_PEDAGOGIQUE')).toHaveLength(4);
+  expect(questions.filter((q) => q.type === 'QUESTION_PEDAGOGIQUE')).toHaveLength(0);
   expect(
     questions.filter((q) => q.type === 'QUESTION_PEDAGOGIQUE' && q.sourceId !== null),
   ).toHaveLength(0);
   expect(questions.filter((q) => q.id === 'CSP-DD-002')).toHaveLength(0);
 });
 
-it('prÃ©serve les 191 Ã©noncÃ©s officiels et les 189 rÃ©ponses client', () => {
+it('préserve les 191 énoncés officiels et les 189 réponses client', () => {
   const reference = JSON.parse(
     readFileSync(new URL('../data/reference-audit.json', import.meta.url), 'utf8'),
   ) as {
@@ -73,7 +73,7 @@ it('prÃ©serve les 191 Ã©noncÃ©s officiels et les 189 rÃ©ponses client', 
   );
 });
 
-it('chaque Ã©noncÃ© officiel publiÃ© figure, Ã  lâ€™identique, dans la liste de son profil', () => {
+it('chaque énoncé officiel publié figure, à l’identique, dans la liste de son profil', () => {
   const audits = {
     CSP: ['reference-audit.json', 191],
     CR: ['reference-audit-cr.json', 209],
@@ -97,7 +97,7 @@ it('chaque Ã©noncÃ© officiel publiÃ© figure, Ã  lâ€™identique, dans
   }
 });
 
-it('refuse ID dupliquÃ©, choix identiques, source manquante, question vide et mauvaise rÃ©ponse', () => {
+it('refuse ID dupliqué, choix identiques, source manquante, question vide et mauvaise réponse', () => {
   const q = questions[0]!;
   expect(() => validateCorpus([q, q], sources)).toThrow();
   expect(() => validateCorpus([{ ...q, sourceId: 'inconnue' }], sources)).toThrow();

@@ -276,7 +276,17 @@ test('chaque profil a son contenu, son examen blanc et sa progression', async ({
 test('question à réponses multiples : il faut cocher toutes les bonnes réponses', async ({
   page,
 }) => {
-  const multi = questions.find((question) => question.correctAnswers)!;
+  // Plus aucun énoncé du corpus n'est à réponses multiples, mais le moteur doit rester correct
+  // (sessions sauvegardées avant le passage au choix unique) : question synthétique.
+  const base = questions.find((question) => question.type === 'QUESTION_OFFICIELLE')!;
+  const multi = {
+    ...base,
+    id: 'TEST-MULTI-1',
+    question: 'Question de test à réponses multiples',
+    answers: ['Réponse A', 'Réponse B', 'Réponse C', 'Réponse D'] as typeof base.answers,
+    correctAnswer: 0,
+    correctAnswers: [0, 2],
+  };
   const right = multi.correctAnswers!;
   await welcome(page);
   await seed(page, {

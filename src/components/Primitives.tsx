@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { getSource } from '../data/content';
+import { sources } from '../data/content';
 import { speak } from '../platform/audio';
 import { Icon } from './Icon';
 
@@ -40,7 +40,8 @@ export function PageHeading({
   );
 }
 export function SourceLink({ id }: { id: string }) {
-  const source = getSource(id);
+  const source = sources.find((entry) => entry.id === id);
+  if (!source) return null; // source retirée depuis l’enregistrement d’une session
   return (
     <a className="source-link" href={source.url} target="_blank" rel="noreferrer">
       <Icon name="link" size={16} />

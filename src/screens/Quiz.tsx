@@ -5,6 +5,7 @@ import { completeSession, recordAnswer } from '../domain/progress';
 import { AudioButton, PageHeading, ProgressBar, SourceLink } from '../components/Primitives';
 import { Icon } from '../components/Icon';
 import { stop } from '../platform/audio';
+import { officialLabel } from '../domain/profiles';
 import {
   correctIndices,
   correctText,
@@ -152,7 +153,7 @@ export function Quiz() {
             }
           >
             {question.type === 'QUESTION_OFFICIELLE'
-              ? 'ÉNONCÉ OFFICIEL CSP'
+              ? officialLabel(question.level)
               : question.type === 'QUESTION_PEDAGOGIQUE'
                 ? 'QUESTION D’ENTRAÎNEMENT REFORMULÉE'
                 : 'EXERCICE D’ENTRAÎNEMENT'}
