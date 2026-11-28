@@ -42,11 +42,11 @@ Le fonctionnement hors connexion est vérifié par des tests automatisés sur na
 
 ## État du contenu
 
-**Profil CSP** : 184 des 191 énoncés officiels sont publiés, chacun avec quatre choix pédagogiques et une seule réponse correcte vérifiée sur une source institutionnelle. Les 7 autres restent différés, dont la question sur le texte énonçant les droits et devoirs des résidents, qui n’a pas de réponse certaine. La revue humaine des corrigés n’est pas attestée (`humanReviewed: false`).
+**Profil CSP** : 190 des 191 énoncés officiels sont publiés, chacun avec quatre choix pédagogiques et une seule réponse correcte vérifiée sur une source institutionnelle. Le dernier reste différé : la question sur le texte énonçant les droits et devoirs des résidents n’a pas de réponse certaine. La revue humaine des corrigés n’est pas attestée (`humanReviewed: false`).
 
 Dans les trois profils, chaque énoncé officiel a quatre propositions dont une seule est vraie, comme à l’examen.
 
-**Profil CR** : 170 des 209 énoncés de la liste officielle sont publiés. **Profil naturalisation** : 201 des 244 énoncés (liste PDF du ministère). Chaque profil a ses propres énoncés, 12 situations d'entraînement et son examen blanc ; les énoncés restants sont différés tant que leur réponse n'est pas vérifiable (voir `docs/QUESTIONS_A_COMPLETER_CR_NAT.md`).
+**Profil CR** : 201 des 209 énoncés de la liste officielle sont publiés. **Profil naturalisation** : 233 des 244 énoncés (liste PDF du ministère). Chaque profil a ses propres énoncés, 12 situations d'entraînement et son examen blanc ; les énoncés restants sont différés tant que leur réponse n'est pas vérifiable (voir `docs/QUESTIONS_A_COMPLETER_CR_NAT.md`).
 
 Détail et limites : [PROJECT_STATUS.md](PROJECT_STATUS.md) et [docs/SOURCES.md](docs/SOURCES.md).
 

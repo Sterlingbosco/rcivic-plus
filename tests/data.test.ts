@@ -13,9 +13,9 @@ const THEMES = [
 ] as const;
 // Énoncés officiels publiés par profil et par thème (PV / SI / DD / HC / VS) ; le reste est différé.
 const PUBLISHED = {
-  CSP: [37, 46, 29, 43, 29],
-  CR: [33, 48, 25, 38, 26],
-  NAT: [27, 47, 21, 66, 40],
+  CSP: [37, 46, 29, 47, 31],
+  CR: [39, 49, 36, 47, 30],
+  NAT: [34, 53, 29, 74, 43],
 } as const;
 // L'histoire existe sous deux préfixes pour la CSP (CSP-HG-… d'origine, CSP-HC-… ensuite) : les ids
 // restent opaques et seuls leur unicité et leur profil comptent (les badges lisent thème et profil).

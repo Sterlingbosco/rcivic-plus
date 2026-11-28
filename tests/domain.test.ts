@@ -134,7 +134,7 @@ describe('quiz indépendant de l’UI', () => {
       theme: themes[index % 5]!,
     }));
     const training = Array.from({ length: 15 }, (_, index) => ({
-      ...questions.at(-1)!,
+      ...[...questions].reverse().find((q) => q.type === 'EXERCICE_ENTRAINEMENT')!,
       id: `SCENARIO-${index}`,
       theme: themes[index % 5]!,
     }));
@@ -251,7 +251,7 @@ describe('réponses multiples', () => {
     const pool = [
       ...Array.from({ length: 35 }, (_, i) => ({ ...base, id: `K-${i}`, theme: themeOf(i) })),
       ...Array.from({ length: 15 }, (_, i) => ({
-        ...questions.at(-1)!,
+        ...[...questions].reverse().find((q) => q.type === 'EXERCICE_ENTRAINEMENT')!,
         id: `S-${i}`,
         theme: themeOf(i),
       })),

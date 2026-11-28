@@ -5,7 +5,7 @@ Dernière validation : 28 novembre 2026 (version du paquet 0.3.1 ; lot introduct
 - [x] environnement — Node 20.11 / npm 10.2 / Git audités ; références intégralement lues ; installation reproductible `npm ci` vérifiée
 - [x] architecture — React / TypeScript strict / Vite ; séparation données, moteurs, plateforme et UI
 - [x] design system — tokens, composants, feedbacks, graphismes originaux et rendu mobile/desktop examinés
-- [x] données — au 28 novembre 2026, 555 énoncés officiels publiés (CSP 184, CR 170, naturalisation 201) + 36 exercices originaux (12 par profil) ; profil CSP : thèmes Institutions (46/46) et Principes et valeurs (37/37) complets ; 191 énoncés + 189 réponses client intégralement préservés hors bundle
+- [x] données — au 28 novembre 2026, 624 énoncés officiels publiés (CSP 190, CR 201, naturalisation 233) + 36 exercices originaux (12 par profil) ; profil CSP : thèmes Institutions (46/46) et Principes et valeurs (37/37) complets ; 191 énoncés + 189 réponses client intégralement préservés hors bundle
 - [x] moteur quiz — sélection sans doublons, choix mélangés, validation, correction, score et reprise
 - [x] apprentissage — cinq unités introductives, 188 micro-leçons CSP, explications, notions clés, sources et audio navigateur
 - [x] révision — erreurs persistées et sélection priorisée ; écran des erreurs et révision intelligente
@@ -13,7 +13,7 @@ Dernière validation : 28 novembre 2026 (version du paquet 0.3.1 ; lot introduct
 - [x] gamification — XP idempotents, niveaux d’expérience, séries et dix badges présentés ; badges acquis conservés
 - [x] examen blanc — 40 questions distinctes tirées du corpus du profil actif (28 connaissances + 12 exercices), 45 minutes, seuil 32/40 ; sans feedback/XP avant la fin ; reprise, résultats par thème, recommandations et corrections finales vérifiés sur mobile
 - [x] statistiques — couverture du lot, précision, tentatives, thèmes, historique et agrégats d’examens
-- [x] profils d’examen — CSP, CR et naturalisation : choix à l’accueil et dans Paramètres, contenu, progression d’examen, statistiques et historique séparés par profil, anciennes sauvegardes migrées vers CSP ; chaque profil a ses énoncés, ses situations d’entraînement et son examen blanc : CSP 184/191, CR 170/209, naturalisation 201/244 (dont un doublon dans la liste)
+- [x] profils d’examen — CSP, CR et naturalisation : choix à l’accueil et dans Paramètres, contenu, progression d’examen, statistiques et historique séparés par profil, anciennes sauvegardes migrées vers CSP ; chaque profil a ses énoncés, ses situations d’entraînement et son examen blanc : CSP 190/191, CR 201/209, naturalisation 233/244 (dont un doublon dans la liste)
 - [x] mode sombre — thème automatique (préférence système) ou réglé dans Paramètres › Apparence (clair / sombre, mémorisé localement) ; toutes les couleurs passent par des variables CSS (`tokens.css`), valeurs sombres dans `dark.css` ; contraste AA du texte contrôlé automatiquement sur dix écrans dans les deux thèmes (`tests/contrast-scan.spec.ts`), pas d’audit humain
 - [x] PWA — manifest, icônes PNG 192/512, service worker versionné ; rechargement, apprentissage et sauvegarde hors connexion testés après premier chargement
 - [x] accessibilité — contrôles initiaux clavier, focus, radios, cibles tactiles, contrastes des contrôles, animations réduites et texte à 200 % ; conformité WCAG complète non certifiée

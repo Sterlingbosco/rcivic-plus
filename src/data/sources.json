@@ -2258,5 +2258,315 @@
     "updatedAt": "2026-02-02",
     "license": "Référence factuelle ; aucun visuel repris",
     "type": "institutional"
+  },
+  {
+    "id": "arb-hda-chagall",
+    "organization": "Ministère de la Culture — Histoire des arts",
+    "title": "Marc Chagall, le triomphe de la musique",
+    "url": "https://histoiredesarts.culture.gouv.fr/Toutes-les-ressources/Philharmonie-Cite-de-la-musique/Marc-Chagall-le-triomphe-de-la-musique",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-fc-idf",
+    "organization": "Ministère de l’Intérieur — Formation civique",
+    "title": "Patrimoine français : sites emblématiques et gastronomie d’Île-de-France",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-sites-emblematiques-et-gastronomie-d-ile-de-france/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-economie-entrepreneuriat-femmes",
+    "organization": "Ministère de l’Économie",
+    "title": "Premier baromètre sur l’entrepreneuriat des femmes en France",
+    "url": "https://presse.economie.gouv.fr/olivia-gregoire-presente-le-premier-barometre-sur-lentrepreneuriat-des-femmes-en-france/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2024-03-07",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-cc-2019-780",
+    "organization": "Conseil constitutionnel",
+    "title": "Décision n° 2019-780 DC du 4 avril 2019",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2019/2019780DC.htm",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2019-04-04",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-sp-provocation-haine",
+    "organization": "Service-Public.fr",
+    "title": "Provocation à la haine, à la violence ou à la discrimination",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32575",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-03-10",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-sp-abandon-dechets",
+    "organization": "Service-Public.fr",
+    "title": "Existe-il une amende pour abandon de déchets dans la rue ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31963",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-06-05",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-ecologie-megots",
+    "organization": "Ministère de la Transition écologique",
+    "title": "Fumer tue • Jeter un mégot pollue",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Fiche-pollution-megots-VDEF.pdf",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-ecologie-tri",
+    "organization": "Ministère de la Transition écologique",
+    "title": "Tri des déchets",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/tri-dechets",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2024-03-01",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-sp-numeros-urgence",
+    "organization": "Service-Public.fr",
+    "title": "Quels sont les numéros en cas d’urgence ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-08-25",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-fc-temoins",
+    "organization": "Ministère de l’Intérieur — Formation civique",
+    "title": "Le rôle des témoins en cas de violences",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/droits-et-devoirs/obligations-et-devoirs-des-personnes-residant-en-france/le-role-des-temoins-en-cas-de-violences/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-elysee-de-gaulle",
+    "organization": "Présidence de la République",
+    "title": "Charles de Gaulle",
+    "url": "https://www.elysee.fr/charles-de-gaulle",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-pref-zone-est",
+    "organization": "Préfecture de la zone de défense et de sécurité Est",
+    "title": "Présentation de la préfecture de zone Est (2015)",
+    "url": "https://www.prefectures-regions.gouv.fr/grand-est/content/download/14556/101852/file/Plaquette+pr%C3%A9sentation+pref+zone_mai+2015.pdf",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2015-05-01",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-oif-langue-2026",
+    "organization": "Organisation internationale de la Francophonie",
+    "title": "« La langue française dans le monde 2026 »",
+    "url": "https://www.francophonie.org/lancement-du-rapport-la-langue-francaise-dans-le-monde-2026-8426",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-03-16",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-paris-louvre",
+    "organization": "Ville de Paris",
+    "title": "Exposition « Louvre Photo » au musée du Louvre",
+    "url": "https://www.paris.fr/evenements/exposition-louvre-photo-au-musee-du-louvre-124629",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-09",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-fc-sejour",
+    "organization": "Ministère de l’Intérieur — Formation civique",
+    "title": "Les démarches relatives au séjour en France",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/demarches-administratives/les-demarches-relatives-au-sejour-en-france/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-eduscol-faq-laicite",
+    "organization": "Éduscol — ministère de l’Éducation nationale",
+    "title": "Parlons laïcité avec les parents d’élèves (FAQ)",
+    "url": "https://eduscol.education.gouv.fr/sites/default/files/document/faq-parlons-laicitepersonnelspdf-123554.pdf",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-justice-divorce",
+    "organization": "Ministère de la Justice",
+    "title": "Divorce : l’essentiel",
+    "url": "https://www.justice.fr/themes/divorce",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2023-09-18",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-ue-euro",
+    "organization": "Union européenne",
+    "title": "Histoire et finalité de l’euro",
+    "url": "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_fr",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-04-21",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-sp-garde-a-vue",
+    "organization": "Service-Public.fr",
+    "title": "Garde à vue",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14837",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2025-07-10",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-sp-tabac",
+    "organization": "Service-Public.fr",
+    "title": "Interdiction de fumer — tabagisme",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F160",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-04-01",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-sp-peine-complementaire",
+    "organization": "Service-Public.fr",
+    "title": "Qu’est-ce qu’une peine complémentaire ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1406",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-04-27",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-elysee-elections",
+    "organization": "Présidence de la République",
+    "title": "L’élection des présidents de la République",
+    "url": "https://www.elysee.fr/la-presidence/l-election-des-presidents-de-la-republique-depuis-195",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2022-12-14",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-fc-bfc",
+    "organization": "Ministère de l’Intérieur — Formation civique",
+    "title": "Patrimoine français : sites emblématiques et gastronomie de Bourgogne-Franche-Comté",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-sites-emblematiques-et-gastronomie-de-bourgogne-franche-comte/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-fc-normandie",
+    "organization": "Ministère de l’Intérieur — Formation civique",
+    "title": "Patrimoine français : sites emblématiques et gastronomie de Normandie",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-sites-emblematiques-et-gastronomie-de-normandie/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-culture-cathedrales",
+    "organization": "Ministère de la Culture",
+    "title": "Les cathédrales",
+    "url": "https://www.culture.gouv.fr/thematiques/monuments-sites/monuments-historiques-sites-patrimoniaux/les-monuments-historiques/les-cathedrales",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-cnrtl-athee",
+    "organization": "CNRTL — Dictionnaire de l’Académie française",
+    "title": "Athée",
+    "url": "https://www.cnrtl.fr/definition/academie9/ath%C3%A9e",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-pref67-inscription",
+    "organization": "Préfecture du Bas-Rhin",
+    "title": "Dispositions du code électoral relatives à l’inscription sur les listes électorales",
+    "url": "https://www.bas-rhin.gouv.fr/contenu/telechargement/60491/432427/file/MUN26%20-%20Affiche%20inscriptions%20LE_vFINALE.pdf",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-pref63-candidats",
+    "organization": "Préfecture du Puy-de-Dôme",
+    "title": "Conditions pour être candidat aux élections municipales 2026",
+    "url": "https://www.puy-de-dome.gouv.fr/Actions-de-l-Etat/Elections-et-citoyennete/Elections/Elections-politiques/ELECTIONS-MUNICIPALES-2026/Espace-candidats/Conditions-pour-etre-candidat",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-dgcl-maire",
+    "organization": "Direction générale des collectivités locales",
+    "title": "Le maire, chef de l’administration municipale",
+    "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/le-maire-chef-de-ladministration-municipale",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-sp-divorce-faute",
+    "organization": "Service-Public.fr",
+    "title": "Divorce pour faute",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10577",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-03-01",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "arb-sp-divorce-mutuel",
+    "organization": "Service-Public.fr",
+    "title": "Divorce par consentement mutuel",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10567",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-11-19",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
   }
 ]
