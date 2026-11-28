@@ -13,7 +13,7 @@ const THEMES = [
 ] as const;
 // Ã‰noncÃ©s officiels publiÃ©s par profil et par thÃ¨me (PV / SI / DD / HC / VS) ; le reste est diffÃ©rÃ©.
 const PUBLISHED = {
-  CSP: [37, 46, 29, 43, 23],
+  CSP: [37, 46, 29, 43, 29],
   CR: [33, 48, 25, 38, 26],
   NAT: [27, 47, 21, 66, 40],
 } as const;
@@ -50,6 +50,7 @@ it('valide tout le corpus, les IDs et les liens vers les sources', () => {
         q.id,
       ).toBe(true);
       expect(q.sourceId, q.id).toBe({ CSP: 'csp-list', CR: 'cr-list', NAT: 'nat-list' }[profile]);
+      if (profile === 'CSP') expect(q.correctAnswers, q.id).toBeUndefined();
     }
   }
   expect(questions.filter((q) => q.type === 'QUESTION_PEDAGOGIQUE')).toHaveLength(4);

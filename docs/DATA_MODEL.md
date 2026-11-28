@@ -20,7 +20,7 @@ ID, mode training/review/exam, questions et choix mélangés, curseur, réponses
 
 ## Audit
 
-Copie textuelle du DOCX intégral, empreinte SHA-256, 189 réponses réparties selon les cinq rubriques, 191 énoncés téléchargés avec URL/date. Aucun alignement automatique aveugle : une omission décale les positions suivantes. Le fichier d’audit brut reste une archive immuable. Le statut courant du contenu intégré est porté par `src/data/questions.json` ; les 163 énoncés non publiés restent à vérifier. L’enrichissement conserve les IDs, le schéma de progression version 1 et les sessions déjà sauvegardées.
+Copie textuelle du DOCX intégral, empreinte SHA-256, 189 réponses réparties selon les cinq rubriques, 191 énoncés CSP téléchargés avec URL/date. Aucun alignement automatique aveugle : une omission décale les positions suivantes. Le fichier d’audit brut reste une archive immuable. Le statut courant du contenu intégré est porté par `src/data/questions.json` ; les effectifs publiés et différés sont suivis dans `PROJECT_STATUS.md`. L’enrichissement conserve les IDs, le schéma de progression version 1 et les sessions déjà sauvegardées.
 
 ## Validation
 

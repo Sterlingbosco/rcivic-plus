@@ -42,7 +42,7 @@ Le fonctionnement hors connexion est vérifié par des tests automatisés sur na
 
 ## État du contenu
 
-**Profil CSP** : 178 des 191 énoncés officiels extraits sont publiés avec une réponse vérifiée sur une source institutionnelle (fiches de formation-civique.interieur.gouv.fr en priorité, puis Service Public, BnF, Légifrance, etc.). Les 13 autres attendent une source lisible ou un arbitrage éditorial. Toutes les réponses restent à relire par un humain (`humanReviewed: false`).
+**Profil CSP** : 184 des 191 énoncés officiels sont publiés, chacun avec quatre choix pédagogiques et une seule réponse correcte vérifiée sur une source institutionnelle. Les 7 autres restent différés, dont la question sur le texte énonçant les droits et devoirs des résidents, qui n’a pas de réponse certaine. Les 4 reformulations pédagogiques restent distinctes et hors examen blanc. La revue humaine des corrigés n’est pas attestée (`humanReviewed: false`).
 
 **Profil CR** : 170 des 209 énoncés de la liste officielle sont publiés. **Profil naturalisation** : 201 des 244 énoncés (liste PDF du ministère). Chaque profil a ses propres énoncés, 12 situations d'entraînement et son examen blanc ; les énoncés restants sont différés tant que leur réponse n'est pas vérifiable (voir `docs/QUESTIONS_A_COMPLETER_CR_NAT.md`).
 

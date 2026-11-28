@@ -4,7 +4,7 @@
     "organization": "Ministère de l’Intérieur",
     "title": "Liste officielle des questions de connaissance — CSP",
     "url": "https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-csp/",
-    "checkedAt": "2026-10-11",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -14,7 +14,7 @@
     "organization": "Ministère de l’Intérieur",
     "title": "Informations générales sur l’examen civique",
     "url": "https://formation-civique.interieur.gouv.fr/examen-civique/informations-g%C3%A9n%C3%A9rales-sur-lexamen-civique/",
-    "checkedAt": "2026-10-11",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -732,9 +732,9 @@
   {
     "id": "v2-mutuelle",
     "organization": "Ministère de l’Intérieur",
-    "title": "La couverture complémentaire santé",
+    "title": "La prise en charge : les différentes couvertures maladie",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-soci%C3%A9t%C3%A9-fran%C3%A7aise/sante/la-prise-en-charge-les-differentes-couvertures-maladie/",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -884,7 +884,7 @@
     "organization": "Ministère de l’Intérieur",
     "title": "Les fleuves français",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/les-fleuves-fran%C3%A7ais/",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -904,7 +904,7 @@
     "organization": "Ministère de l’Intérieur",
     "title": "Les ports français",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/la-france-dans-leurope-et-dans-le-monde/les-ports-francais/",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -914,7 +914,7 @@
     "organization": "Ministère de l’Intérieur",
     "title": "Provence-Alpes-Côte d’Azur",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/provence-alpes-cote-d-azur/",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -964,7 +964,7 @@
     "organization": "Service-Public.gouv.fr",
     "title": "À partir de quel âge peut-on travailler ?",
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1649",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": "2026-06-01",
     "license": "Référence factuelle ; aucun visuel repris",
     "type": "institutional"
@@ -974,7 +974,7 @@
     "organization": "Service-Public.gouv.fr",
     "title": "Assiduité scolaire et absentéisme",
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1899",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": "2025-11-06",
     "license": "Référence factuelle ; aucun visuel repris",
     "type": "institutional"
@@ -992,10 +992,10 @@
   {
     "id": "n1-paris",
     "organization": "Ville de Paris",
-    "title": "L'action internationale de la Ville de Paris, c'est quoi ?",
+    "title": "L’action internationale de la Ville de Paris, c'est quoi ?",
     "url": "https://www.paris.fr/pages/paris-a-l-international-2433",
-    "checkedAt": "2026-10-13",
-    "updatedAt": null,
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-10-07",
     "license": "Référence factuelle ; aucun visuel repris",
     "type": "institutional"
   },
@@ -1004,7 +1004,7 @@
     "organization": "Bibliothèque nationale de France",
     "title": "Notice de personne \"Piaf, Édith (1915-1963)\"",
     "url": "https://catalogue.bnf.fr/ark:/12148/cb13898453f",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Référence factuelle ; aucun visuel repris",
     "type": "institutional"
@@ -1154,7 +1154,7 @@
     "organization": "Bibliothèque nationale de France",
     "title": "Conquête et colonisation de l’Algérie",
     "url": "https://essentiels.bnf.fr/fr/mot-cle/907402b4-e385-420f-bb0a-4e22fff4ef46-conquete-et-colonisation-lalgerie",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Référence factuelle ; aucun visuel repris",
     "type": "institutional"
@@ -1192,9 +1192,9 @@
   {
     "id": "cr-hc2-idf",
     "organization": "Ministère de l’Intérieur",
-    "title": "Île-de-France — Formation civique",
+    "title": "Île-de-France",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/ile-de-france/",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -1414,7 +1414,7 @@
     "organization": "Ministère de l’Intérieur",
     "title": "Exercice de l’autorité parentale (1/2)",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-soci%C3%A9t%C3%A9-fran%C3%A7aise/parentalite/exercice-de-l-autorite-parentale-1/",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -1434,7 +1434,7 @@
     "organization": "Ministère de l’Intérieur – Formation civique",
     "title": "Le droit du travail (1/5)",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-soci%C3%A9t%C3%A9-fran%C3%A7aise/emploi/le-droit-au-travail-1/",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -1822,9 +1822,9 @@
   {
     "id": "nat-hc3-ara",
     "organization": "Ministère de l’Intérieur — Formation civique",
-    "title": "Auvergne-Rhône-Alpes — Formation civique",
+    "title": "Auvergne-Rhône-Alpes",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/auvergne-rhone-alpes/",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -2034,7 +2034,7 @@
     "organization": "Ministère de l’Intérieur",
     "title": "L’école pour les enfants allophones",
     "url": "https://formation-civique.interieur.gouv.fr/fiches-par-journ%C3%A9e/journ%C3%A9e-1/vivre-dans-la-soci%C3%A9t%C3%A9-fran%C3%A7aise/parentalit%C3%A9/l-ecole-pour-les-enfants-allophones/",
-    "checkedAt": "2026-10-13",
+    "checkedAt": "2026-11-28",
     "updatedAt": null,
     "license": "Etalab 2.0, sauf contenus tiers signalés",
     "type": "institutional"
@@ -2076,6 +2076,86 @@
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3156",
     "checkedAt": "2026-10-13",
     "updatedAt": "2026-06-01",
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "csp-presidents",
+    "organization": "Ministère de l’Intérieur",
+    "title": "Les présidents de la Vème République",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/la-cinquieme-republique/les-presidents-de-la-cinquieme-republique/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Etalab 2.0, sauf contenus tiers signalés",
+    "type": "institutional"
+  },
+  {
+    "id": "csp-gaulle-bnf",
+    "organization": "Bibliothèque nationale de France",
+    "title": "Charles De Gaulle",
+    "url": "https://essentiels.bnf.fr/fr/mot-cle/e5b3281a-4178-4dfb-9988-81a31c7e6ab6-charles-gaulle",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Référence factuelle ; aucun visuel repris",
+    "type": "institutional"
+  },
+  {
+    "id": "csp-decolonisation",
+    "organization": "Ministère de l’Intérieur",
+    "title": "Recomposition de l’ordre mondial : la décolonisation",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-decolonisation/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Etalab 2.0, sauf contenus tiers signalés",
+    "type": "institutional"
+  },
+  {
+    "id": "csp-musique",
+    "organization": "Ministère de l’Intérieur",
+    "title": "Patrimoine français : des artistes emblématiques dans l’univers de la musique",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-dans-univers-musique/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Etalab 2.0, sauf contenus tiers signalés",
+    "type": "institutional"
+  },
+  {
+    "id": "csp-auteurs",
+    "organization": "Ministère de l’Intérieur",
+    "title": "Patrimoine français : des artistes emblématiques parmi les auteurs (2/3)",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-parmi-les-auteurs-2/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Etalab 2.0, sauf contenus tiers signalés",
+    "type": "institutional"
+  },
+  {
+    "id": "csp-permis",
+    "organization": "Ministère de l’Intérieur",
+    "title": "Les démarches du quotidien comme le permis de conduire (1/2)",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-soci%C3%A9t%C3%A9-fran%C3%A7aise/demarches-administratives/les-demarches-du-quotidien-comme-le-permis-de-conduire-1/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Etalab 2.0, sauf contenus tiers signalés",
+    "type": "institutional"
+  },
+  {
+    "id": "csp-pass",
+    "organization": "Ministère de l’Intérieur",
+    "title": "Accès aux soins : les structures d’accueil gratuites",
+    "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-soci%C3%A9t%C3%A9-fran%C3%A7aise/sante/acces-aux-soins-les-structures-d-accueil-gratuites/",
+    "checkedAt": "2026-11-28",
+    "updatedAt": null,
+    "license": "Etalab 2.0, sauf contenus tiers signalés",
+    "type": "institutional"
+  },
+  {
+    "id": "csp-soins-urgents",
+    "organization": "Direction de l’information légale et administrative",
+    "title": "Qu'est-ce que l'aide médicale de l'État (AME) ?",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3079",
+    "checkedAt": "2026-11-28",
+    "updatedAt": "2026-04-01",
     "license": "Référence factuelle ; aucun visuel repris",
     "type": "institutional"
   }

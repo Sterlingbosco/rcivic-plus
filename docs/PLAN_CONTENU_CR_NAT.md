@@ -64,3 +64,7 @@ Objectif : que les profils **CR** (carte de résident) et **NAT** (naturalisatio
 - Contrôle qualité : titres des 110 nouvelles sources comparés mécaniquement au titre réel des pages (seules des différences d'apostrophes, une page anglaise de l'Élysée corrigée, 6 pages illisibles ou PDF non vérifiables mécaniquement) ; 9 réponses signalées comme fragiles par les agents retirées (source faible, énoncé trop ouvert) ; 7 sources devenues orphelines supprimées.
 - Les énoncés différés sont listés avec leur motif dans `docs/QUESTIONS_A_COMPLETER_CR_NAT.md` pour arbitrage humain.
 - Reste à faire : arbitrage des différés, relecture éditoriale humaine (tous les corrigés sont en `humanReviewed: false`), vérification humaine des sources lues par résumé.
+
+## Suivi du 28/11/2026
+
+Le lot CSP porte ce profil à **184 publiés / 7 différés** : 9 QCM existants révisés, 6 nouveaux énoncés officiels. Aucun arbitrage transposé aux autres profils : **CR 170 / 39**, **naturalisation 201 / 42** (plus le doublon conservé dans l’audit).
