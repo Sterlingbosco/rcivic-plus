@@ -1,6 +1,6 @@
 apply plugin: 'com.android.application'
 
-// Passés par le workflow (-PappVersionName=0.3.1 -PappVersionCode=<n>) ; valeurs locales par défaut.
+// Passés par le workflow (-PappVersionName=<version du package.json>-PappVersionCode=<n>) ; valeurs locales par défaut.
 def appVersionCode = (project.findProperty('appVersionCode') ?: '1').toString().toInteger()
 def appVersionName = (project.findProperty('appVersionName') ?: '0.0.0-local').toString()
 

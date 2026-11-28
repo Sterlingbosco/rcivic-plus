@@ -26,7 +26,7 @@ RCIVIC+ est une application web installable (PWA). Pour Android, un APK est auss
 2. L'ouvrir sur le téléphone et autoriser l'installation depuis cette source si Android le demande.
 3. Lancer RCIVIC+ : tout le contenu est dans l'application, sans connexion nécessaire.
 
-L'APK est signé avec une clé de **debug** (adaptée à une installation directe, pas à un magasin d'applications) ; les mises à jour passent par un nouvel APK. Sa progression est **séparée** de celle de la version web : exportez puis refaites vos réglages plutôt que d'attendre une synchronisation. Il est construit par GitHub Actions (`.github/workflows/android.yml`) et n'a pas encore été testé sur un téléphone réel.
+L'APK est signé avec une clé de **debug** (adaptée à une installation directe, pas à un magasin d'applications) ; les mises à jour passent par un nouvel APK, installé par-dessus l'ancien. **Venant de la 0.3.1** : Android refusera la mise à jour (signature différente) ; il faut désinstaller l'ancienne application, ce qui efface sa progression (l'export JSON depuis Paramètres en garde une trace, mais l'application ne sait pas encore la réimporter). Sa progression est **séparée** de celle de la version web : exportez puis refaites vos réglages plutôt que d'attendre une synchronisation. Il est construit par GitHub Actions (`.github/workflows/android.yml`) et n'a pas encore été testé sur un téléphone réel.
 
 **Android (Chrome, sans APK)**
 

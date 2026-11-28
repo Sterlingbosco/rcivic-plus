@@ -33,6 +33,17 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: npx cap sync android
+      # Clé de debug fixe : sans elle, chaque runner en génère une nouvelle et Android refuse la mise à jour.
+      - name: Installer la clé de signature stable
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_DEBUG_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            mkdir -p ~/.android
+            echo "$KEYSTORE_B64" | base64 -d > ~/.android/debug.keystore
+          else
+            echo "::warning::Secret ANDROID_DEBUG_KEYSTORE_B64 absent : APK signé avec une clé temporaire."
+          fi
       - name: Construire l'APK de debug
         working-directory: android
         run: |
